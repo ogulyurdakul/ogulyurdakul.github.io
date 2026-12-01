@@ -1,7 +1,7 @@
 ---
 marp: true
 theme: default
-class: invert
+class: 
 transition: slide-up
 paginate: true
 header: "[home](#slime-molds-and-problem-solving) > [the slime mold](#the-slime-itself-physarum-polycephalum) > [to err is ~~human~~ slime mold](#to-err-is-human-slime-mold) > [computational models](#computational-models) > [results and outcomes](#results-and-outcomes) > [future directions](#future-directions)"
@@ -619,6 +619,69 @@ footer: "
   - `slime = circuitSlime(world, options)`
   - `slime = softmaxSlime(world, options)`
   - `slime = MHslime(world, options)`
+
+<div class="columns3" style="grid-template-columns: 1fr 1fr 1fr">
+<div>
+
+
+</div>
+<div>
+
+
+</div>
+<div>
+
+</div>
+</div>
+
+---
+
+<!-- 
+footer: "
+    
+"
+-->
+
+## results and outcomes
+
+- a `ratinabox`-style toolbox emerges!
+  - `world = slimeWorld(node_locs, C_, light, slime, opts)`
+  - `slime = circuitSlime(world, options)`
+  - `slime = softmaxSlime(world, options)`
+  - `slime = MHslime(world, options)`
+- example:
+
+<div class="columns3" style="grid-template-columns: 1fr 1fr 1fr">
+<div>
+
+![height:300 center](results/random_map.png) 
+
+</div>
+<div>
+
+![height:300 center](results/random_env.png)
+
+</div>
+<div>
+
+</div>
+</div>
+
+---
+
+<!-- 
+footer: "
+    
+"
+-->
+
+## results and outcomes
+
+- a `ratinabox`-style toolbox emerges!
+  - `world = slimeWorld(node_locs, C_, light, slime, opts)`
+  - `slime = circuitSlime(world, options)`
+  - `slime = softmaxSlime(world, options)`
+  - `slime = MHslime(world, options)`
 - example:
 
 <div class="columns3" style="grid-template-columns: 1fr 1fr 1fr">
@@ -635,6 +698,23 @@ footer: "
 <div>
 
 ![height:300 center](results/circuit_random.gif)
+
+</div>
+</div>
+
+---
+
+## results and outcomes - 2
+
+### path-finding and detours
+
+<div class="columns3" style="grid-template-columns: 1fr 1fr">
+<div>
+
+![height:500 center](results/circuit_gridWorld.gif)
+
+</div>
+<div>
 
 </div>
 </div>
@@ -672,6 +752,23 @@ footer: "
 </div>
 <div>
 
+</div>
+</div>
+
+---
+
+## results and outcomes - 3
+
+### path memory
+
+<div class="columns3" style="grid-template-columns: 1fr 1fr">
+<div>
+
+![height:500 center](results/circuit_gridWorld2.gif)
+
+</div>
+<div>
+
 ![height:500 center](results/circuit_gridWorld3.gif)
 
 </div>
@@ -691,7 +788,41 @@ footer: "
 </div>
 <div>
 
+</div>
+</div>
+
+---
+
+## results and outcomes - 4
+
+### undesirable paths
+
+<div class="columns3" style="grid-template-columns: 1fr 1fr">
+<div>
+
+![height:500 center](results/light_gridWorld.png)
+
+</div>
+<div>
+
 ![height:500 center](results/circuit_gridWorld4.gif)
+
+</div>
+</div>
+
+---
+
+## results and outcomes - 5
+
+### railway map
+
+<div class="columns3" style="grid-template-columns: 1fr 1fr">
+<div>
+
+![height:500 center](results/bigger/circuit_gridWorld_noShuffle.gif)
+
+</div>
+<div>
 
 </div>
 </div>
