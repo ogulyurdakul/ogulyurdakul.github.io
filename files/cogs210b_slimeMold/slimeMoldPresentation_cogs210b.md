@@ -1,7 +1,7 @@
 ---
 marp: true
 theme: default
-class: 
+class: invert
 transition: slide-up
 paginate: true
 header: "[home](#slime-molds-and-problem-solving) > [the slime mold](#the-slime-itself-physarum-polycephalum) > [to err is ~~human~~ slime mold](#to-err-is-human-slime-mold) > [computational models](#computational-models) > [results and outcomes](#results-and-outcomes) > [future directions](#future-directions)"
