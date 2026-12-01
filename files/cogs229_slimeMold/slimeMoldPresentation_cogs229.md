@@ -99,7 +99,7 @@ style: |
 <div class="columns2" style="grid-template-columns: 3fr 2fr" >
 <div>
 
-*November 24st, 2026*
+*November 24th, 2026*
 
 *Oğul Can Yurdakul*
 
